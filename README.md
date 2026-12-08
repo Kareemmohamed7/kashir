@@ -1,11 +1,21 @@
-# برنامج الكاشير
+# Kashir · برنامج الكاشير
 
-نسخة من الملفات المنشورة على: https://kashir-masr-pwa.surge.sh
+Offline-first Arabic cashier PWA: record sales, manage items and read reports, and keep working with no connection.
 
-التحميل اتعمل يوم 7 ديسمبر 2026 من نفس الموقع الشغّال. الملفات هنا هي اللي المتصفح بيحمّلها فعلًا، من غير أي تعديل.
+![Kashir · برنامج الكاشير preview](docs/preview.png)
 
-برنامج كاشير (PWA) بواجهة عربية: بيع، أصناف، تقارير، ويشتغل أوفلاين.
+**Live:** https://kashir-ten.vercel.app
 
-## ملاحظات
-- الموقع ده نسخة ثابتة. أي تعديل في الملفات دي مش بيتنشر على الموقع لوحده.
-- لو عايز تشغّله محليًا: افتح index.html في المتصفح، أو شغّل سيرفر محلي في نفس الفولدر.
+## What it does
+
+- Point-of-sale screen for recording sales
+- Item management and daily reports
+- Installable PWA with a service worker for offline use
+
+## Stack
+
+`HTML/CSS/JavaScript` · `PWA` · `Service worker`
+
+## Notes
+
+This repo holds the files exactly as published on the live site.
